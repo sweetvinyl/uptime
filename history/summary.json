@@ -4,16 +4,16 @@
     "url": "https://sugarserver.sweetvinyl.com/uptimerobotcheck",
     "icon": "https://icons.duckduckgo.com/ip3/sugarserver.sweetvinyl.com.ico",
     "slug": "sugarserver",
-    "status": "down",
+    "status": "up",
     "uptime": "86.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.75%",
+    "uptimeDay": "98.37%",
+    "uptimeWeek": "99.77%",
+    "uptimeMonth": "99.70%",
     "uptimeYear": "85.57%",
     "time": 289,
-    "timeDay": 351,
-    "timeWeek": 290,
-    "timeMonth": 296,
+    "timeDay": 342,
+    "timeWeek": 294,
+    "timeMonth": 297,
     "timeYear": 289,
     "dailyMinutesDown": {
       "2026-01-27": 1204,
@@ -78,7 +78,7 @@
       "2026-10-11": 1353,
       "2026-10-10": 304,
       "2026-12-08": 110,
-      "2026-12-18": 0
+      "2026-12-18": 23
     }
   }
 ]
